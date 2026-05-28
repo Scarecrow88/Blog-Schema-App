@@ -118,7 +118,6 @@ body {
         margin-right: 20px;
         flex-direction: column;
         background-color: var(--fifth-color);
-        font-weight: 900;
         position: fixed;
         left: 0;
         top: 60px;

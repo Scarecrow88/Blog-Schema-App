@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --first-color: #ff4d6d;
+    --second-color: #800f2f;
+    --third-color: #a4133c;
+    --fourth-color: #c9184a;
+    --fifth-color: #590d22;
+    --text-color: #ffffff;
+    --color-shadow: black;
+    --bg-color: #E9D6AF;
+    --container-before-color: rgba(161, 56, 52, 0.747);
+    --scrollbar-track: #ff4d6d;
+    --scrollbar-thumb: #590d22;
+}
+.containerbox {
+    width: 100%;
+    height: 500px;
+    position: relative; 
+    margin-top: 80px;
+    background-image: url(../img/Wallpaper11.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.containerbox:before {
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: var(--container-before-color);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.containerarticlebox article {
+    background-color: var(--bg-color);
+}
+.containerarticlebox img {
+    width: 70%;
+}
+.containerinfobox {
+    max-width: 1200px;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.containerinfobox h1 {
+    font-size: 60px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+.containerinfobox p {
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--text-color);
+}
+.containerarticlebox {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+}
+article {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+    box-shadow: 20px 20px 20px -20px var(--color-shadow);
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+article:before {
+    content: '';
+    width: 100%;
+    height: 6px;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    background-color: var(--second-color);
+}
+article h1, h2 {
+    margin-top: 20px;
+    font-weight: 500;
+    font-size: 40px;
+}
+article p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: var(--color-shadow);
+    text-align: justify;
+}
+article img {
+    width: 100%;
+    margin-top: 20px;
+}
+@media screen and (max-width: 966px) {
+    .containerarticlebox {
+        display: block;
+        width: 75%;
+    }
+    .containerarticlebox img {
+        width: 80%;
+    }
+}
+@media screen and (max-width: 768px) {
+    .containerbox {
+        margin-top: 60px;
+    }
+}
+@media screen and (max-width: 431px) {
+    .containerarticlebox img {
+        width: 80%;
+    }
+    .containerinfobox p {
+        padding: 0 15px;
+    }
+} 
