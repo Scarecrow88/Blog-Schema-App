@@ -1,0 +1,13 @@
+:root {
+    --first-color: #ff4d6d;
+    --second-color: #800f2f;
+    --third-color: #a4133c;
+    --fourth-color: #c9184a;
+    --fifth-color: #590d22;
+    --text-color: #ffffff;
+    --color-shadow: black;
+    --bg-color: #E9D6AF;
+    --container-before-color: rgba(161, 56, 52, 0.747);
+    --scrollbar-track: #ff4d6d;
+    --scrollbar-thumb: #590d22;
+}
